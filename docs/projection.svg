@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 318" width="1000" height="318" role="img" aria-labelledby="title desc">
+  <title id="title">ICap on two gradient vectors</title>
+  <desc id="desc">The anchor is (1, 0). Projecting the conflicting gradient (-2, 1) gives (0, 1). The gradient sum changes from (-1, 1) to (1, 1).</desc>
+  <rect width="1000" height="318" rx="18" fill="#f4f7fb"/>
+  <path d="M500 24V294" stroke="#ccd6e3" stroke-width="1.5"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <g font-size="21" font-weight="bold" fill="#142d48">
+      <text x="36" y="43">1. Project the conflicting gradient</text>
+      <text x="536" y="43">2. Add the anchor</text>
+    </g>
+    <g stroke="#becdde" stroke-width="1.5" fill="none">
+      <path d="M55 214H452 M282 75V238 M555 214H950 M750 75V238"/>
+      <path d="M102 209v10 M192 209v10 M372 209v10 M277 124h10 M660 209v10 M840 209v10 M745 124h10"/>
+    </g>
+    <g stroke="#92a9bf" stroke-width="1.8" stroke-dasharray="5 5" fill="none">
+      <path d="M102 124V214 M102 124H282 M660 124V214 M660 124H840 M840 124V214"/>
+    </g>
+    <g fill="none" stroke-width="4" stroke-linecap="round">
+      <path d="M282 214 114 130 M750 214 670 134" stroke="#be502a"/>
+      <path d="M282 214V137 M750 214 830 134" stroke="#00776d"/>
+      <path d="M282 214H359" stroke="#3558ad"/>
+    </g>
+    <path d="M102 124 119 125 113 137Z M660 124 677 130 666 141Z" fill="#be502a"/>
+    <path d="M282 124 275 140 289 140Z M840 124 823 130 834 141Z" fill="#00776d"/>
+    <path d="M372 214 356 207 356 221Z" fill="#3558ad"/>
+    <path d="M282 198H298V214" fill="none" stroke="#00776d" stroke-width="1.8"/>
+    <g fill="#142d48">
+      <circle cx="282" cy="214" r="4"/><circle cx="750" cy="214" r="4"/>
+    </g>
+    <g font-size="17" font-weight="bold">
+      <text x="56" y="104" fill="#a24021">Task (-2, 1)</text>
+      <text x="298" y="104" fill="#006a61">Projected (0, 1)</text>
+      <text x="303" y="247" fill="#3558ad">Anchor (1, 0)</text>
+      <text x="568" y="104" fill="#a24021">Sum (-1, 1)</text>
+      <text x="792" y="104" fill="#006a61">ICap (1, 1)</text>
+    </g>
+    <g font-size="16" fill="#435b75">
+      <text x="36" y="288">Only the component opposing the anchor changes.</text>
+      <text x="536" y="288">Arrows show gradients before the optimizer step.</text>
+    </g>
+  </g>
+</svg>

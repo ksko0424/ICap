@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icap-torch"
+version = "0.1.0"
+description = "IC-Anchored Projection for combining multiple loss gradients in PyTorch"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0"]
+keywords = ["pytorch", "gradient projection", "multi-task learning", "PINNs"]
+
+[project.urls]
+Repository = "https://github.com/ksko0424/ICap"
+
+[tool.setuptools]
+packages = ["icap_torch"]
